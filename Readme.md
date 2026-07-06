@@ -1,0 +1,1 @@
+# Um Script que automatiza umas coisas no KPatience
